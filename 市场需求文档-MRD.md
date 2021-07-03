@@ -14,4 +14,4 @@
 
 * APP_CMS仓库
     - issues共20条，[链接](https://github.com/DilunZhu/APP_cms/issues?q=is%3Aissue+is%3Aclosed)
-    - “提交”共26条，[链接](https://github.com/DilunZhu/APP_cms/commits/main)
+    - “提交”共27条，[链接](https://github.com/DilunZhu/APP_cms/commits/main)
