@@ -10,7 +10,7 @@
 
 * APP_team仓库
     - issue共20条，[链接](https://github.com/DilunZhu/APP_team/issues?q=is%3Aissue+is%3Aclosed)
-    - “提交”共30条，[链接](https://github.com/DilunZhu/APP_team/commits/main)
+    - “提交”共31条，[链接](https://github.com/DilunZhu/APP_team/commits/main)
 
 * APP_CMS仓库
     - issues共20条，[链接](https://github.com/DilunZhu/APP_cms/issues?q=is%3Aissue+is%3Aclosed)
